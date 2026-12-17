@@ -1,68 +1,85 @@
-<h1 align="center">Hi, I'm Arman Bhatia 👋</h1>
+# Hi, I'm Arman Bhatia 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arman-bhatia" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:arman.bhatia.1407@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+IT Support and Cybersecurity professional with approximately 4 years of experience across technical support, network troubleshooting, endpoint management, and identity and access administration. My background includes supporting Windows environments, managing endpoints through Microsoft Intune, troubleshooting Active Directory and MFA issues, and investigating Windows event logs.
+
+I hold an Honours Degree in Computer Programming from Algonquin College and industry certifications including CompTIA Security+, CompTIA A+, CompTIA Network+, and Cisco CCNA. I combine hands-on IT support and networking experience with practical cybersecurity labs focused on endpoint monitoring, security event detection, access management, and system administration.
+
+My goal is to continue developing in IT operations, applying my technical foundation to help maintain secure, reliable, and well-managed IT environments.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/arman-bhatia)
+- 🌐 [Portfolio](https://portfolioo-arman.netlify.app/)
+- 📧 arman.bhatia.1407@gmail.com
+
+## 🛠️ Technical Skills
+
+- **Endpoint Management:** Microsoft Intune, MDM, endpoint compliance, patching and remediation
+- **Identity & Access:** Active Directory, account management, password resets, MFA
+- **Operating Systems:** Windows 11, Windows Server
+- **Networking:** LAN/WAN, VPN, routers, switches, network troubleshooting
+- **Monitoring & Troubleshooting:** Wazuh, Windows Event Logs, incident documentation, escalation handling
+- **Security:** Endpoint monitoring, access controls, security event investigation
+
+## 💼 Professional Experience
+
+**Manager | goeasy**  
+*September 2025 – Present*
+- Manage customer escalations across multiple communication channels.
+- Coordinate tasks and deadlines with management, employees, customers, and external stakeholders.
+- Handle confidential information in accordance with privacy and security procedures.
+
+**Technical Support Specialist | NewPage Solutions Inc.**  
+*January 2022 – January 2024*
+- Administered Microsoft Intune across 200+ endpoints, monitoring device compliance, antivirus status, and remediation requirements.
+- Supported account access, password resets, and MFA enrollment across a 350+ device environment.
+- Investigated 70+ Windows System and Application log events monthly in a 200+ user environment.
+- Maintained an average resolution time of approximately 15 minutes and escalated complex events with documented findings.
+
+**IT Support and Network Engineer | Vodafone**  
+*August 2017 – February 2019*
+- Configured and maintained routers, switches, and network devices.
+- Troubleshot LAN, WAN, and VPN connectivity issues.
+- Monitored network performance, documented incidents, and escalated complex faults.
+
+## 🔬 Projects & Hands-on Labs
+
+### Endpoint Monitoring Deployment – Wazuh
+- Onboarded 25+ endpoints into a Wazuh monitoring environment.
+- Configured alerting for failed logons, file changes, and privilege escalation.
+- Documented investigation and response runbooks to support independent alert triage.
+
+### Windows Autopilot & Intune Deployment Lab
+- Practised provisioning Windows 11 devices using Windows Autopilot and Microsoft Intune.
+- Configured device configuration and compliance profiles.
+- Tested application deployment, installation troubleshooting, and mobile device enrollment.
+
+### Active Directory & Group Policy Lab
+- Built a Windows Server domain environment with Windows client machines.
+- Configured password policies, account lockout settings, and device restrictions.
+- Practised account unlocks, access troubleshooting, and documenting resolutions.
+
+### 3CX IP Telephony Lab
+*Planned*
+- Planned a test PBX environment with 3CX.
+- Intended to practise extension setup, call routing, and SIP troubleshooting.
+
+**More projects and code samples are available in my GitHub repositories. Check out the [Repositories tab](https://github.com/ArmanBhatia0100?tab=repositories) to explore additional projects and work.**
+
+## 🎓 Education
+
+**Honours Degree – Computer Programming**  
+Algonquin College, Ottawa | August 2025  
+GPA: 3.7
+
+**Web Development and Media Design**  
+Algonquin College, Ottawa | January 2022
+
+## 📜 Certifications
+
+- CompTIA Security+
+- CompTIA A+
+- CompTIA Network+
+- Cisco CCNA
 
 ---
 
-### 🛡️ About Me
-
-- 🔍 IT professional transitioning into cybersecurity with **2+ years of enterprise IT support experience**
-- 🏢 Background in **Active Directory**, **Microsoft 365**, endpoint protection, and MFA deployment across 200+ user environments
-- 🧪 Currently building detection & monitoring skills through a **home lab running Kali Linux and pfSense**
-- 🎯 Actively working through SOC-focused rooms by attacking and defending **Home Labs System**
-- 📜 Holds **CompTIA Security+**, **CompTIA A+**, **Cisco CCNA**, and **eJPT (Junior Penetration Tester)**
-- 📈 Pursuing **CompTIA CySA+** and **Splunk Core** certifications
-- 🎓 Computer Programming and Analysis @ Algonquin College
-
----
-
-### 🧰 Core Skills
-
-**Security & Monitoring**
-`Splunk Enterprise Security` `Wireshark` `Log Analysis` `Incident Documentation` `Endpoint Security` `MFA`
-
-**Networking**
-`Active Directory` `Microsoft 365` `Cisco CCNA` `pfSense` `TCP/IP Fundamentals`
-
-**Offensive Security**
-`Kali Linux` `Nmap` `Enumeration & Footprinting` `Vulnerability Assessment`
-
-**Certifications**
-
-![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)
-![A+](https://img.shields.io/badge/CompTIA-A%2B-blue?style=flat-square)
-![eJPT](https://img.shields.io/badge/INE-eJPT-orange?style=flat-square)
-
----
-
-### 💼 Experience Highlights
-
-**IT Support Analyst** — Newpage Solutions *(Jan 2024 – Feb 2026)*
-- First point of contact for hardware, software, and network issues across 200+ users
-- Managed AD & M365 accounts, onboarding/offboarding, and least-privilege access
-- Supported MFA enrollment, password resets, and endpoint compliance
-- Documented recurring issues to improve resolution time and team consistency
-
----
-
-### 🧪 What I'm Working On
-
-- 🖥️ Home lab environments for network reconnaissance and enumeration practice
-- 📊 Building Splunk dashboards and detection rules for common attack patterns
-- 📝 Writing up lab exercises and walkthroughs to document my learning
-
----
-
-### 📫 Let's Connect
-
-I'm actively looking for roles in the Greater Toronto Area / remote. Feel free to reach out!
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/arman-bhatia" target="_blank">LinkedIn</a> •
-  <a href="https://portfolioo-arman.netlify.app/" target="_blank">Portfolio</a> •
-  <a href="mailto:arman.bhatia.1407@gmail.com">Email</a>
-</p>
+*Continuously building practical skills in cybersecurity, IT operations, networking, and systems administration through hands-on projects and technical learning.*
